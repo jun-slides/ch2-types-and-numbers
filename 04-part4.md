@@ -10,6 +10,28 @@ drawings:
 
 # Continue Part 4
 
+
+---
+src: ./pages/exercises/age-calculator.md  
+---
+
+---
+src: ./pages/exercises/life-in-weeks.md          
+---
+
+---
+src: ./pages/exercises/celsius-to-fahrenheit.md  
+---
+
+---
+src: ./pages/exercises/fahrenheit-to-celsius.md  
+---
+
+---
+src: ./pages/shorthand-assignment.md
+---
+
+
 ---
 src: ./pages/7-quotes-escape-characters.md
 ---

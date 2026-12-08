@@ -18,6 +18,7 @@ Asks for total minutes and converts it into hour and minutes, so 90 minutes → 
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
     
@@ -28,6 +29,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 
@@ -43,6 +45,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Solution

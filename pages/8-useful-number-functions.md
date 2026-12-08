@@ -1,5 +1,6 @@
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # Useful Number Functions

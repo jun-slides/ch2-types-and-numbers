@@ -1,5 +1,6 @@
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Single Quotes vs Double Quotes
@@ -14,6 +15,7 @@ print('Hello, World!')   # single quotes — same output
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # Single Quotes vs Double Quotes
@@ -27,15 +29,20 @@ The reason Python has both is so you can put quote characters *inside* your stri
 
 </v-clicks>
 
+<v-click>
+
 ```python {*|1|2|3}
 print("It's a beautiful day.")               # ✅ single quote inside double
 print('He said, "Python is great!"')         # ✅ double quote inside single
 print('It's a beautiful day.')               # ❌ ERROR — Python gets confused
 ```
 
+</v-click>
+
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Escaping with Backslash
@@ -61,6 +68,7 @@ The backslash tells Python: *treat the next character as literal text, not as st
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # The \n Newline
@@ -93,6 +101,7 @@ c
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # print() Ends with \n
@@ -112,16 +121,21 @@ SueSmith
 
 </v-click>
 
+<v-click>
+
+[QUESTION] What does `print("Hello", end=' ')` do differently from plain `print("Hello")`?
+
+</v-click>
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Escape Sequences
 
-Other useful escape sequences:
+Useful escape sequences:
 
-<v-clicks>
 
 - `\n` — new line
 - `\t` — tab (indentation)
@@ -129,17 +143,13 @@ Other useful escape sequences:
 - `\'` — literal single quote
 - `\"` — literal double quote
 
-</v-clicks>
 
-<v-click>
 
-[QUESTION] What does `print("Hello", end=' ')` do differently from plain `print("Hello")`?
-
-</v-click>
 
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Exercise: Fix the Quotes
@@ -157,6 +167,7 @@ print('He's saying "Hello" to her')   # broken
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Solution
@@ -193,15 +204,10 @@ print("He's saying \"Hello\" to her")   # or: print('He\'s saying "Hello" to her
 ```
 ````
 
-<v-click>
-
-[QUESTION] The last line has two valid solutions. What's the difference between them?
-
-</v-click>
-
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Exercise: One Print, Four Lines
@@ -220,6 +226,7 @@ Job: Developer
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Solution

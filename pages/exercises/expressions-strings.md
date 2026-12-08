@@ -4,13 +4,13 @@ layout: quote
 
 # String Expressions
 
-<v-clicks>
+<v-click>
 
 You already know how to join strings with `+`, repeat them with `*`, and change them with methods like `.upper()`. Mix these and you get a **string expression**: Python works it out to a single **new string**.
 
-</v-clicks>
+</v-click>
 
-<table v-click="4">
+<table v-click="2">
   <thead>
     <tr v-click><th>Ingredient</th><th>Example</th><th>Works out to</th></tr>
   </thead>
@@ -26,6 +26,7 @@ You already know how to join strings with `+`, repeat them with `*`, and change 
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Variables in String Expressions
@@ -70,13 +71,16 @@ print(first + " " + last)   # Ada Lovelace
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Methods Are Part of the Expression
 
 <v-click>
 
-A method call is a lot like a function call such as `len()`: it gives back a value. For string methods that value is a new string, so you can use it anywhere a string could go:
+A method call is a lot like a function call such as `len()` it gives back a value. 
+<br>
+For string methods that value is a new string, so you can use it anywhere a string could go:
 
 </v-click>
 
@@ -141,6 +145,7 @@ print("Hi " + name.title())  # Hi Sam
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Chaining Methods
@@ -183,15 +188,11 @@ print(text.replace("cats", "dogs").upper())   # I LIKE DOGS
 ```
 ````
 
-<v-click>
-
-[QUESTION] Why does `"3" + "4"` give `"34"` but `3 + 4` give `7`?
-
-</v-click>
 
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Parentheses Change the Result
@@ -237,6 +238,7 @@ print(("ab" + "c") * 3)   # abcabcabc
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Parentheses and Methods
@@ -288,6 +290,7 @@ print(("a" + "b").upper())   # AB
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Putting It Together
@@ -352,6 +355,7 @@ print(laugh * 3 + " " + word.upper() + "!")   # hahaha HEY!
 
 ---
 layout: quote
+zoom: 1.1
 ---
 
 # String Expression Exercises
@@ -373,6 +377,7 @@ c = "go"
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Join and Repeat: Exercise 1
@@ -414,6 +419,7 @@ a + b + c   # "ho-go"
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Join and Repeat: Exercise 2
@@ -455,6 +461,7 @@ a * 3   # "hohoho"
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Join and Repeat: Exercise 3
@@ -504,6 +511,7 @@ a + b * 2 + c   # "ho--go"
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # With Parentheses:
@@ -521,6 +529,7 @@ c = "go"
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Parentheses: Exercise 1
@@ -570,6 +579,7 @@ c = "go"
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Parentheses: Exercise 2
@@ -627,6 +637,7 @@ c = "go"
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Parentheses: Exercise 3
@@ -686,6 +697,7 @@ a + (b + c) * 2   # "ho-go-go"
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Methods Exercises:
@@ -702,6 +714,7 @@ sound = "meow"
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Methods: Exercise 1
@@ -746,6 +759,7 @@ sound = "meow"
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Methods: Exercise 2
@@ -790,6 +804,7 @@ animal + sound.upper()   # "catMEOW"
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Methods: Exercise 3
@@ -841,6 +856,7 @@ sound = "meow"
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # Challenge Exercises:
@@ -859,6 +875,7 @@ dash = "-"
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Challenge: Exercise 1
@@ -908,6 +925,7 @@ phrase.replace("cats", "dogs").upper()   # "I LIKE DOGS"
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Challenge: Exercise 2
@@ -973,6 +991,7 @@ name.title() + " " + name.upper() * 2   # "Ada ADAADA"
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Challenge: Exercise 3
@@ -1038,6 +1057,7 @@ dash = "-"
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Challenge: Exercise 4
@@ -1095,6 +1115,7 @@ phrase.replace("like", "love").replace("cats", name.title())   # "I love Ada"
 
 ---
 layout: quote
+zoom: 1.1
 ---
 
 # Write the Expression
@@ -1104,6 +1125,7 @@ Write one expression (inside `print()`) that produces the expected output. The v
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Example 1: Laugh Generator
@@ -1129,6 +1151,7 @@ print(laugh.upper() * 3 + "!")   # HAHAHA!
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Example 2: Email Address Builder
@@ -1156,6 +1179,7 @@ print(first.lower() + "." + last.lower() + "@" + domain)   # maya.khan@school.or
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Example 3: Menu Banner
@@ -1181,6 +1205,7 @@ print("=" * 5 + " " + title.upper() + " " + "=" * 5)   # ===== MENU =====
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Example 4: Echo

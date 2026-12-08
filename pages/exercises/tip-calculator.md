@@ -20,6 +20,7 @@ Calculates the tip and total amount based on bill and tip percentage entered by 
 
 ---
 layout: quote
+zoom: 1.2
 ---
   
 # Instructions
@@ -32,6 +33,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.3
 ---
   
 # Starting code:
@@ -51,6 +53,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.3
 ---
   
 # Solution:

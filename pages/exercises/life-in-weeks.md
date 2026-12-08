@@ -48,6 +48,7 @@ Use them wisely 😉.
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
     
@@ -68,6 +69,7 @@ age = input("Enter your age: ")
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
     

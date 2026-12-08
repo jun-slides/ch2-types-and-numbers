@@ -1,5 +1,6 @@
 ---
 layout: quote
+zoom: 1.3
 ---
 
 
@@ -11,6 +12,7 @@ Solve these exercises using pen and paper and then type the code into an editor 
 
 ---
 layout: quote
+zoom: 1.4
 ---
 
 # Basic Expressions:
@@ -23,6 +25,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.4
 ---
 
 # Basic Expressions Solution:
@@ -83,6 +86,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.4
 ---
 
 
@@ -95,9 +99,10 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.4
 ---
 
-# Solution Expressions with Parentheses 
+# Solution:
 
 ````md magic-move {lines:true}
 ```python {*|1}
@@ -167,6 +172,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.4
 ---
 
 
@@ -180,9 +186,10 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.4
 ---
 
-# Solution Expressions with Exponents:
+# Solution:
 
 ````md magic-move {lines:true}
 ```python {*|1}
@@ -243,6 +250,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.4
 ---
 
 
@@ -257,9 +265,10 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.4
 ---
 
-# Solution Challenge Exercises:
+# Solution:
 
 ````md magic-move {lines:true}
 ```python {*|1}
@@ -407,6 +416,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.1
 ---
 
 # Write expressions for the following problems
@@ -438,6 +448,7 @@ Formula for circle's area is $\pi r ^ 2$
 
 ---
 layout: quote
+zoom: 1.1
 ---
 
 
@@ -468,6 +479,7 @@ Calculate the average of these test scores: 85, 92, 78, 90, 88
 
 ---
 layout: quote
+zoom: 1.1
 ---
 
 

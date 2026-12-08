@@ -18,6 +18,7 @@ Calculates how many pizzas to order for a party.
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 
@@ -38,6 +39,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.15
 ---
 
 

@@ -1,5 +1,6 @@
 ---
 layout: quote
+zoom: 1.1
 ---
 
 # Numbers in Python
@@ -30,6 +31,7 @@ Basic math works as expected:
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 
@@ -45,6 +47,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 
@@ -129,6 +132,7 @@ print(8 / 3)
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # More Math Operators
@@ -147,6 +151,7 @@ Operations you might not be familiar with
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 
@@ -159,6 +164,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.1
 ---
 
 

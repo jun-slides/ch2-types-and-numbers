@@ -1,5 +1,6 @@
 ---
 layout: quote
+zoom: 1.1
 ---
 
 # Python Data Types
@@ -19,6 +20,7 @@ Not all data is the same. Python has different **data types** for different kind
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Strings (str)
@@ -44,6 +46,7 @@ print(10 + 20)       # Outputs: 30 (addition)
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Integers (int)
@@ -71,6 +74,7 @@ population = 7_900_000_000    # Same as 7900000000
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Floats (float)

@@ -1,5 +1,6 @@
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # Type Errors and Type Checking
@@ -15,6 +16,7 @@ print("Your name has " + num_chars + " characters")
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 

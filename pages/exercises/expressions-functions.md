@@ -29,16 +29,19 @@ Besides numbers, an expression can also contain **variables** and **function cal
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # Variables in Expressions
 
 <v-click>
 
-When Python sees a variable inside an expression, it swaps the variable for the value stored in it, then does the math as usual:
+When Python sees a variable inside an expression, it swaps the variable for the value stored in it:
 
 </v-click>
 
+
+<v-click>
 
 
 ````md magic-move {lines:true}
@@ -63,26 +66,42 @@ quantity = 3
 print(60)
 ```
 
+
+```python {4}
+price = 20
+quantity = 3
+
+print(60)                 # Output: 60
+```
+
 ```python {*}
 price = 20
 quantity = 3
 
-print(price * quantity)   # 60
+print(price * quantity)   # Output: 60
 ```
 ````
 
 
+</v-click>
+
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # The Right Side of = Is an Expression
 
 <v-click>
 
-The right side of an `=` is also an expression. Python works it out first, then stores the answer in the variable on the left:
+The right side of an `=` is also an expression. 
+<br>
+Python works it out first, then stores the answer in the variable on the left:
 
 </v-click>
+
+
+<v-click>
 
 ````md magic-move {lines:true}
 ```python {*|4}
@@ -125,14 +144,25 @@ total = 55
 print(55)
 ```
 
+
+```python {5}
+price = 20
+quantity = 3
+
+total = 55  
+print(55)            # Output: 55 
+```
+
 ```python {*}
 price = 20
 quantity = 3
 
 total = price * quantity - 5   
-print(total)                   # 55
+print(total)         # Output: 55
 ```
 ````
+
+</v-click>
 
 <v-click>
 
@@ -143,15 +173,22 @@ print(total)                   # 55
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Function Calls in Expressions
 
 <v-click>
 
-A function call is an expression too. When the function finishes, it **gives back a value**, and that value takes the place of the call:
+A function call is an expression too. 
+<br>
+When the function finishes, it **gives back a value**,
+<br>
+ and that value takes the place of the call:
 
 </v-click>
+
+<v-click>
 
 ````md magic-move {lines:true}
 ```python {*|1}
@@ -175,10 +212,12 @@ print(12)
 ```
 
 ```python {*}
-print(len("Python"))       # 6
-print(len("Python") * 2)   # 12
+print(len("Python"))       # Output: 6
+print(len("Python") * 2)   # Output: 12
 ```
 ````
+
+</v-click>
 
 <v-click>
 
@@ -207,7 +246,7 @@ Here are a few built-in functions you can use inside expressions (we'll look at 
 
 <table v-click="3">
   <thead>
-    <tr v-click><th>Function call</th><th>Gives back</th><th>Result</th></tr>
+    <tr v-click><th>Function call</th><th>Return value</th><th>Result</th></tr>
   </thead>
   <tbody>
     <tr v-click><td><code>len("Hello")</code></td><td>number of characters</td><td><code>5</code></td></tr>
@@ -226,15 +265,20 @@ Here are a few built-in functions you can use inside expressions (we'll look at 
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Arguments Can Be Expressions Too
 
 <v-click>
 
-The argument you put into a function can be an expression too. Python solves the inside first, then runs the function:
+The argument you put into a function can be an expression too. 
+<br>
+Python solves the inside first, then runs the function:
 
 </v-click>
+
+<v-click>
 
 ````md magic-move {lines:true}
 ```python {*}
@@ -250,9 +294,15 @@ print(7)
 ```
 
 ```python {*}
-print(abs(3 - 10))   # 7
+print(7)              # Output: 7
+```
+
+```python {*}
+print(abs(3 - 10))    # Output: 7
 ```
 ````
+
+</v-click>
 
 <v-click>
 
@@ -263,6 +313,7 @@ print(abs(3 - 10))   # 7
 
 ---
 layout: quote
+zoom: 1.4
 ---
 
 # Putting It Together
@@ -270,12 +321,10 @@ layout: quote
 <v-click>
 
 Our order of operations gets one new step at the very start.
-
-</v-click>
-
-<v-click>
-
-Python first swaps in the variables and runs the function calls (inside-out), and then follows PEMDAS as before.
+<br>
+Python first swaps in the variables and runs the function calls (inside-out), 
+<br>
+and then follows PEMDAS as before.
 
 </v-click>
 
@@ -323,21 +372,10 @@ print(len(name) + age * 2)   # 28
 ```
 ````
 
-<v-click>
-
-Even `print()` is a function call. The expression inside its parentheses is solved first, and then `print()` displays the result.
-
-</v-click>
-
-<v-click>
-
-[MODIFY] Change `name` to your own name and `age` to your age. Predict the output before you run it.
-
-</v-click>
-
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # Expression Exercises: Variables and Function Calls
@@ -359,6 +397,7 @@ lives = 4
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Variables: Exercise 1
@@ -410,6 +449,7 @@ score + bonus * 2   # 18
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Variables: Exercise 2
@@ -460,6 +500,7 @@ lives = 4
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Variables: Exercise 3
@@ -509,6 +550,7 @@ score / lives + bonus   # 6.0
     
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Expressions with Function Calls:
@@ -519,6 +561,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Function Calls: Exercise 1
@@ -544,6 +587,7 @@ len("Python") + 4   # 10
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Function Calls: Exercise 2
@@ -573,6 +617,7 @@ abs(5 - 12) * 2   # 14
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Function Calls: Exercise 3
@@ -608,6 +653,7 @@ max(3, 8, 5) - min(3, 8, 5)   # 5
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Variables and Function Calls Together:
@@ -625,6 +671,7 @@ quantity = 3
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 
@@ -675,6 +722,7 @@ len(word) * 2   # 12
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Together: Exercise 2
@@ -732,6 +780,7 @@ price * quantity + len(word)   # 18
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Together: Exercise 3
@@ -796,6 +845,7 @@ max(price, quantity) ** 2 - min(price, quantity)   # 13
     
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Challenge Exercises:
@@ -815,6 +865,7 @@ name = "Alex"
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Challenge: Exercise 1
@@ -880,6 +931,7 @@ abs(a - b) * len(name)   # 12
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Challenge: Exercise 2
@@ -945,6 +997,7 @@ max(a, b) // 3 + len(name) ** 2   # 19
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Challenge: Exercise 3
@@ -1026,6 +1079,7 @@ name = "Alex"
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Challenge: Exercise 4

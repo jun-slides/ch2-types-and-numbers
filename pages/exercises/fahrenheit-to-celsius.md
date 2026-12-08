@@ -24,6 +24,7 @@ Convert Temperature given in Fahrenheit to Celsius using formula:  $C = {5\above
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 
@@ -36,6 +37,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 
@@ -55,6 +57,7 @@ print()
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Solution

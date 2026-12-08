@@ -1,5 +1,6 @@
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # Formatting Numbers
@@ -49,9 +50,10 @@ The `:.2f` means "format as float with 2 decimal places."
 
 ---
 layout: quote
+zoom: 1.4
 ---
 
-# Formatting Numbers Example
+# Formatting Numbers Animation
 
 ````md magic-move {lines:true}
 ```python {*|2}

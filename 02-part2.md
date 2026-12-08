@@ -12,39 +12,15 @@ drawings:
 # Continue Part 2
 
 
-
 ---
-src: ./pages/3-type-conversion.md
----
-
----
-src: ./pages/4-number-input.md
----
-
----
-src: ./pages/5-type-checking.md
----
-
----
-src: ./pages/exercises/add-two-digits.md 
----
-
----
-src: ./pages/exercises/tip-calculator.md
----
-
----
-src: ./pages/exercises/split-the-bill.md
----
-
----
-src: ./pages/exercises/minutes-to-hours.md  
+src: ./pages/exercises/expressions-functions.md
 ---
 
 
 ---
-src: ./pages/6-formatting-numbers.md
+src: ./pages/exercises/expressions-strings.md
 ---
+
 
 ---
 layout: cover

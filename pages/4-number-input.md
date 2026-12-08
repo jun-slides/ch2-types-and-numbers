@@ -1,5 +1,6 @@
 ---
 layout: quote
+zoom: 1.3
 ---
 
 
@@ -23,6 +24,7 @@ print(age + 10)  # This will ERROR!
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 
@@ -55,6 +57,7 @@ print(price * 2)
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Input Type Conversion animation 1
@@ -112,6 +115,7 @@ print(age + 10)
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Input Type Conversion animation 2

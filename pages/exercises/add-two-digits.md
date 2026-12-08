@@ -17,6 +17,7 @@ Asks you to type a 2 digit number, and outputs the sum of itâ€™s digits so 45 â†
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 
@@ -36,6 +37,7 @@ e.g. if the input was 35, then the output should be 3 + 5 = 8
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
     
@@ -55,6 +57,7 @@ layout: quote
     
 ---
 layout: quote
+zoom: 1.3
 ---
     
 # Solution Animation

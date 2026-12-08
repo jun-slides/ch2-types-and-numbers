@@ -11,24 +11,38 @@ drawings:
 
 # Continue Part 3
 
+
 ---
-src: ./pages/exercises/age-calculator.md  
+src: ./pages/3-type-conversion.md
 ---
 
 ---
-src: ./pages/exercises/life-in-weeks.md          
+src: ./pages/4-number-input.md
 ---
 
 ---
-src: ./pages/exercises/celsius-to-fahrenheit.md  
+src: ./pages/5-type-checking.md
 ---
 
 ---
-src: ./pages/exercises/fahrenheit-to-celsius.md  
+src: ./pages/exercises/add-two-digits.md 
 ---
 
 ---
-src: ./pages/shorthand-assignment.md
+src: ./pages/exercises/tip-calculator.md
+---
+
+---
+src: ./pages/exercises/split-the-bill.md
+---
+
+---
+src: ./pages/exercises/minutes-to-hours.md  
+---
+
+
+---
+src: ./pages/6-formatting-numbers.md
 ---
 
 

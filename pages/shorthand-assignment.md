@@ -1,10 +1,11 @@
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Shorthand Assignment Operators
 
-When modifying a variable based on its current value:
+Used when modifying a variable based on its current value:
 
 ````md magic-move {lines:true}
 ```python {*|2}
@@ -42,6 +43,7 @@ score += 1          # Shorthand (same result)
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # All Shorthand Operators
@@ -58,6 +60,7 @@ x /= 5    # x = x / 5
 
 ---
 layout: quote
+zoom: 1.4
 ---
 
 # Shorthand: += and -=
@@ -115,6 +118,7 @@ x -= 3
 
 ---
 layout: quote
+zoom: 1.4
 ---
 
 # Shorthand: *= and /=

@@ -24,6 +24,7 @@ Ask for temperature in Celsius and convert it into Fahrenheit. using formula:  $
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Instructions
@@ -35,6 +36,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Starting code
@@ -54,6 +56,7 @@ print()
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Solution:

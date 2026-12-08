@@ -1,5 +1,6 @@
 ---
 layout: quote
+zoom: 1.2
 ---
 
 
@@ -65,6 +66,7 @@ print(price * 2)   # 39.98
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 
@@ -114,6 +116,7 @@ print(age_int + 5)   # 30
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 
@@ -123,6 +126,7 @@ In real life you won’t be given the type of your choice so you need to be able
 
 ---
 layout: quote
+zoom: 1.1
 ---
 
 # Type Conversion: Practical Example

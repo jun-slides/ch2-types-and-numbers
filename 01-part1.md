@@ -36,15 +36,6 @@ src: ./pages/exercises/expressions.md
 ---
 
 
----
-src: ./pages/exercises/expressions-functions.md
----
-
-
----
-src: ./pages/exercises/expressions-strings.md
----
-
 
 ---
 layout: cover
