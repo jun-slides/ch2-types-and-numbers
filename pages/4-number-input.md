@@ -6,20 +6,35 @@ zoom: 1.3
 
 # Getting Numbers from Input
 
-`input()` always returns text. To do math, convert it:
+`input()` always returns a string. To do math, convert it:
 
 
-
-```python {*|1|2|*} {lines:true} 
+````md magic-move {lines:true} 
+```python {*|1} 
 age = input("How old are you? ")
-print(age + 10)  # This will ERROR!
+print(age + 10)
 ```
 
-<v-click>
+```python {1|2} 
+age = '25'
+print(age + 10)
+```
 
-[PREDICT] Why does this fail?
+```python {2} 
+age = '25'
+print('25' + 10)
+```
 
-</v-click>
+```python {2} 
+age = '25'
+print('25' + 10)   # TypeError: can only concatenate str (not "int") to str
+```
+
+```python  
+age = input("How old are you? ")
+print(age + 10)    # TypeError: can only concatenate str (not "int") to str
+```
+````
 
 
 ---

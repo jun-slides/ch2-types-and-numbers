@@ -21,11 +21,11 @@ src: ./pages/4-number-input.md
 ---
 
 ---
-src: ./pages/5-type-checking.md
+src: ./pages/exercises/add-two-digits.md 
 ---
 
 ---
-src: ./pages/exercises/add-two-digits.md 
+src: ./pages/5-type-checking.md
 ---
 
 ---
